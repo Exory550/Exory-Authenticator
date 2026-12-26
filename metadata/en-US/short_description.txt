@@ -1,1 +1,1 @@
-Free, secure and open source 2FA app to manage tokens for your online services
+Open source 2FA app with an encrypted vault. A fork of Aegis.

@@ -26,13 +26,9 @@ import com.google.android.material.color.MaterialColors;
 
 public class AboutActivity extends AegisActivity {
 
-    private static String GITHUB = "https://github.com/beemdevelopment/Aegis";
+    private static String GITHUB = "https://github.com/Exory550/Exory-Authenticator";
     private static String WEBSITE_ALEXANDER = "https://alexbakker.me";
     private static String GITHUB_MICHAEL = "https://github.com/michaelschattgen";
-
-    private static String MAIL_BEEMDEVELOPMENT = "beemdevelopment@gmail.com";
-    private static String WEBSITE_BEEMDEVELOPMENT = "https://beem.dev/";
-    private static String PLAYSTORE_BEEMDEVELOPMENT = "https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -80,15 +76,6 @@ public class AboutActivity extends AegisActivity {
         View btnMichael = findViewById(R.id.btn_michael);
         btnMichael.setOnClickListener(v -> openUrl(GITHUB_MICHAEL));
 
-        View btnMail = findViewById(R.id.btn_email);
-        btnMail.setOnClickListener(v -> openMail(MAIL_BEEMDEVELOPMENT));
-
-        View btnWebsite = findViewById(R.id.btn_website);
-        btnWebsite.setOnClickListener(v -> openUrl(WEBSITE_BEEMDEVELOPMENT));
-
-        View btnRate = findViewById(R.id.btn_rate);
-        btnRate.setOnClickListener(v -> openUrl(PLAYSTORE_BEEMDEVELOPMENT ));
-
         View btnChangelog = findViewById(R.id.btn_changelog);
         btnChangelog.setOnClickListener(v -> {
             ChangelogDialog.create()
@@ -129,15 +116,6 @@ public class AboutActivity extends AegisActivity {
         ClipData data = ClipData.newPlainText("text/plain", text);
         clipboard.setPrimaryClip(data);
         Toast.makeText(this, messageId, Toast.LENGTH_SHORT).show();
-    }
-
-    private void openMail(String mailaddress) {
-        Intent mailIntent = new Intent(Intent.ACTION_SENDTO);
-        mailIntent.setData(Uri.parse("mailto:" + mailaddress));
-        mailIntent.putExtra(Intent.EXTRA_EMAIL, mailaddress);
-        mailIntent.putExtra(Intent.EXTRA_SUBJECT, R.string.app_name_full);
-
-        startActivity(Intent.createChooser(mailIntent, getString(R.string.email)));
     }
 
     private String getThemeColorAsHex(@AttrRes int attributeId) {
