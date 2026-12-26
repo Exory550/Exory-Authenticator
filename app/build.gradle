@@ -81,7 +81,7 @@ android {
         }
         release {
             manifestPlaceholders = [
-                title: "Exory Authenticator",
+                title: "Exory Auth",
                 iconName: "ic_launcher",
                 fileProviderAuthority: "${fileProviderAuthority}"
             ]

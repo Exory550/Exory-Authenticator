@@ -1,5 +1,5 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="app_name" translatable="false">Exory Authenticator</string>
+    <string name="app_name" translatable="false">Exory Auth</string>
     <string name="app_name_full" translatable="false">Exory Authenticator</string>
     <string name="org_name_full" translatable="false">Original Aegis authors (Beem Development)</string>
     <string name="fork_notice" translatable="false">Fork of Aegis Authenticator, maintained by Exory550. Not affiliated with or endorsed by Beem Development.</string>
