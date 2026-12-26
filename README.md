@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo.png" alt="Exory Authenticator logo" width="128"></p>
+
 # Exory Authenticator
 
 A free and open source two-factor authentication (2FA) app for Android.
@@ -8,6 +10,15 @@ A free and open source two-factor authentication (2FA) app for Android.
 - Encrypted backups
 
 **Before relying on it:** keep a backup of your vault. Losing it can lock you out of your accounts.
+
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/codes.png" alt="Code list" width="200">
+  <img src="docs/screenshots/add.png" alt="Add an entry" width="200">
+  <img src="docs/screenshots/settings.png" alt="Settings" width="200">
+  <img src="docs/screenshots/about.png" alt="About page" width="200">
+</p>
 
 ## Install
 
