@@ -432,13 +432,7 @@
     <string name="third_party_licenses">Lizenzen von Dritten</string>
     <string name="third_party_licenses_description">Lizenzen für die von Exory Authenticator verwendeten Bibliotheken von Dritten</string>
     <string name="country_netherlands">Niederlande</string>
-    <string name="email_us">Eine E-Mail schreiben</string>
-    <string name="visit_website">Unsere Website besuchen</string>
-    <string name="about_support">Unterstützung</string>
-    <string name="support_rate">Bewerten</string>
-    <string name="support_rate_description">Unterstütze uns, indem du eine Bewertung im Google Play Store hinterlässt</string>
     <string name="webview_error">Dieses Gerät unterstützt kein WebView, das zum Anzeigen des Änderungsprotokolls und der Lizenz erforderlich ist. Es fehlt eine Systemkomponente.</string>
-    <string name="email">E-Mail</string>
     <string name="time_sync_warning_title">Automatische Zeitsynchronisierung</string>
     <string name="time_sync_warning_message">Exory Authenticator ist auf die Synchronisierung der Systemzeit angewiesen, um korrekte Codes zu generieren. Eine Abweichung von nur wenigen Sekunden kann zu falschen Codes führen. Es sieht so aus, als ob dein Gerät nicht so konfiguriert ist, dass es die Zeit automatisch synchronisiert. Möchtest du das jetzt tun?</string>
     <string name="time_sync_warning_disable">Höre auf, mich zu warnen. Ich weiß, was ich tue.</string>

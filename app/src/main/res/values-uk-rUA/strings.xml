@@ -454,13 +454,7 @@
     <string name="third_party_licenses">Сторонні ліцензії</string>
     <string name="third_party_licenses_description">Ліцензії сторонніх бібліотек, які використовує Exory Authenticator</string>
     <string name="country_netherlands">Нідерланди</string>
-    <string name="email_us">Написати листа</string>
-    <string name="visit_website">Відвідати наш веб-сайт</string>
-    <string name="about_support">Підтримка</string>
-    <string name="support_rate">Оцінити</string>
-    <string name="support_rate_description">Підтримайте нас, залишивши відгук на Google Play Store</string>
     <string name="webview_error">Цей пристрій не підтримує веб-перегляд, необхідний для перегляду журналу змін і ліцензії. У ньому відсутній системний компонент.</string>
-    <string name="email">Ел. пошта</string>
     <string name="time_sync_warning_title">Автоматична синхронізація часу</string>
     <string name="time_sync_warning_message">Exory Authenticator залежить від системного часу для генерації правильних кодів. Відхилення всього на кілька секунд може призвести до неправильних кодів. Схоже, ваш пристрій не налаштовано на автоматичну синхронізацію часу. Бажаєте зробити це зараз?</string>
     <string name="time_sync_warning_disable">Припиніть мене попереджати. Я знаю, що роблю.</string>

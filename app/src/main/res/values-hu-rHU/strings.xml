@@ -431,13 +431,7 @@
     <string name="third_party_licenses">Harmadik felek licencei</string>
     <string name="third_party_licenses_description">Az Exory Authenticator által használt, harmadik féltől származó programkönyvtárok licencei</string>
     <string name="country_netherlands">Hollandia</string>
-    <string name="email_us">Írjon egy e-mailt</string>
-    <string name="visit_website">Keresse fel weboldalunkat</string>
-    <string name="about_support">Támogatás</string>
-    <string name="support_rate">Értékelés</string>
-    <string name="support_rate_description">Támogasson minket azzal, hogy értékelést ír a Google Play Áruházban</string>
     <string name="webview_error">Ez az eszköz nem támogatja a webes nézetet, amely szükséges a változásnapló és a licenc megtekintéséhez. Ez egy hiányzó rendszerösszetevő.</string>
-    <string name="email">E-mail</string>
     <string name="time_sync_warning_title">Automatikus időszinkronizálás</string>
     <string name="time_sync_warning_message">Az Exory Authenticator a rendszeridőre támaszkodik a helyes kódok előállításánál. Néhány másodperces eltérés is hibás kódok előállítását eredményezheti. Úgy tűnik az eszközön nincs bekapcsolva az automatikus időszinkronizálás. Be akarja most ezt kapcsolni?</string>
     <string name="time_sync_warning_disable">Ne figyelmeztessen. Tudom mit csinálok.</string>

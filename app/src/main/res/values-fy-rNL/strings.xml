@@ -432,13 +432,7 @@
     <string name="third_party_licenses">Lisinsjes fan tredden</string>
     <string name="third_party_licenses_description">Lisinsjes fan biblioteken fan tredden brûkt troch Exory Authenticator</string>
     <string name="country_netherlands">Nederlân</string>
-    <string name="email_us">Stjoer in e-mailberjocht</string>
-    <string name="visit_website">Besykje ús website</string>
-    <string name="about_support">Stipe</string>
-    <string name="support_rate">Beoardielje</string>
-    <string name="support_rate_description">Stypje ús troch in beoardieling yn de Google Play Store efter te litten</string>
     <string name="webview_error">Dit apparaat stipet gjin webview, hokker nedich is om de wizigingen te besjen. It mist in systeemkomponint.</string>
-    <string name="email">E-mailadres</string>
     <string name="time_sync_warning_title">Automatyske tiidsyngronisaasje</string>
     <string name="time_sync_warning_message">Exory Authenticator is ôfhinklik fan syngronisearre systeemtiid om krekte koaden te generearjen. In ôfwiking fan op syn minst inkelde sekonden kin liede ta net krekte koaden. It liket derop dat jo apparaat net ynsteld is om de tiid automatysk te syngronisearjen. Wolle jo dit no dwaan?</string>
     <string name="time_sync_warning_disable">Stop mei my te warskôgjen. Ik wit wat ik doch.</string>

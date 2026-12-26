@@ -422,13 +422,7 @@
     <string name="third_party_licenses">서드파티 라이선스</string>
     <string name="third_party_licenses_description">Exory Authenticator가 사용하는 서드파티 라이브러리</string>
     <string name="country_netherlands">네덜란드</string>
-    <string name="email_us">이메일 쓰기</string>
-    <string name="visit_website">웹사이트 방문하기</string>
-    <string name="about_support">지원</string>
-    <string name="support_rate">평가</string>
-    <string name="support_rate_description">구글 플레이 스토어에서 리뷰를 남겨 응원해주세요</string>
     <string name="webview_error">이 기기는 변경 내역 및 라이선스를 보는 데 필요한 웹 뷰를 지원하지 않습니다. 시스템 구성 요소가 누락된 것입니다.</string>
-    <string name="email">이메일</string>
     <string name="time_sync_warning_title">자동 시간 동기화</string>
     <string name="time_sync_warning_message">Exory Authenticator는 올바른 코드를 생성하기 위해 시스템 동기화 시간에 의존합니다. 몇 초만 벗어나도 잘못된 코드가 생성될 수 있습니다. 장치가 시간을 자동으로 동기화하도록 설정되지 않은 것 같습니다. 지금 변경하시겠나요?</string>
     <string name="time_sync_warning_disable">그만해!! 나는 다 알아!!</string>

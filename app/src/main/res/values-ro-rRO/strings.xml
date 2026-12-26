@@ -430,13 +430,7 @@
     <string name="third_party_licenses">Licențe terțe</string>
     <string name="third_party_licenses_description">Licenţele bibliotecilor terţe pe care Exory Authenticator le utilizează</string>
     <string name="country_netherlands">Olanda</string>
-    <string name="email_us">Scrie un e-mail</string>
-    <string name="visit_website">Vizitează site-ul nostru web</string>
-    <string name="about_support">Asistență</string>
-    <string name="support_rate">Evaluează</string>
-    <string name="support_rate_description">Sprijiniți-ne lăsând o recenzie în Google Play</string>
     <string name="webview_error">Acest dispozitiv nu acceptă vizualizare web, care este necesară pentru a vizualiza jurnalul modificărilor și licența. Îi lipsește o componentă de sistem.</string>
-    <string name="email">Email</string>
     <string name="time_sync_warning_title">Sincronizare automată a timpului</string>
     <string name="time_sync_warning_message">Exory Authenticator-ul se bazează pe un sistem de timp pentru a fi sincronizat pentru a genera codurile corecte. O abatere de doar câteva secunde ar putea duce la coduri incorecte. Se pare că dispozitivul tău nu este configurat pentru a sincroniza automat timpul. Dorești să faci acest lucru acum?</string>
     <string name="time_sync_warning_disable">Nu mă mai avertiza. Ştiu ce fac.</string>

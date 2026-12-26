@@ -421,13 +421,7 @@
     <string name="third_party_licenses">第三方许可</string>
     <string name="third_party_licenses_description">Exory Authenticator 用到的第三方库的许可</string>
     <string name="country_netherlands">荷兰</string>
-    <string name="email_us">发送电子邮件</string>
-    <string name="visit_website">访问我们的网站</string>
-    <string name="about_support">支持</string>
-    <string name="support_rate">评分</string>
-    <string name="support_rate_description">通过在 Google Play 商店留下评论来支持我们</string>
     <string name="webview_error">此设备不支持 webview，这是查看更新日志和许可证所必需的。你的系统缺少这一组件。</string>
-    <string name="email">电子邮件</string>
     <string name="time_sync_warning_title">自动同步时间</string>
     <string name="time_sync_warning_message">Exory Authenticator 依靠系统时间来同步生成正确的验证码。仅几秒钟的偏差可能会导致验证码错误。您的设备似乎未配置为自动同步时间。您现在要设置自动同步时间吗？</string>
     <string name="time_sync_warning_disable">不要再次提醒。我知道我在做什么。</string>

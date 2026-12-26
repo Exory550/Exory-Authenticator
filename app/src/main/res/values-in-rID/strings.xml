@@ -420,13 +420,7 @@
     <string name="third_party_licenses">Lisensi pihak ketiga</string>
     <string name="third_party_licenses_description">Lisensi pustaka pihak ketiga yang digunakan Exory Authenticator</string>
     <string name="country_netherlands">Belanda</string>
-    <string name="email_us">Tuliskan email</string>
-    <string name="visit_website">Kunjungi situs web kami</string>
-    <string name="about_support">Dukung</string>
-    <string name="support_rate">Beri penilaian</string>
-    <string name="support_rate_description">Dukung kami dengan meninggalkan ulasan di Google Play Store</string>
     <string name="webview_error">Perangkat ini tidak mendukung tampilan web yang diperlukan untuk melihat catatan perubahan dan lisensi. Komponen sistem tidak ada.</string>
-    <string name="email">Email</string>
     <string name="time_sync_warning_title">Sinkronisasi waktu otomatis</string>
     <string name="time_sync_warning_message">Exory Authenticator mengandalkan waktu sistem untuk disinkronkan menjadi kode yang benar. Selisih hanya beberapa detik dapat menyebabkan kode salah. Sepertinya perangkat Anda tidak dikonfigurasi untuk menyinkronkan waktu secara otomatis. Apakah Anda ingin melakukannya sekarang?</string>
     <string name="time_sync_warning_disable">Berhenti memperingatkan saya. Saya tahu apa yang saya lakukan.</string>

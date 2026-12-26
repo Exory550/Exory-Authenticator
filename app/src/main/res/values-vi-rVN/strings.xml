@@ -422,13 +422,7 @@
     <string name="third_party_licenses">Giấy phép bên thứ ba</string>
     <string name="third_party_licenses_description">Các thư viện nguồn mở mà Exory Authenticator sử dụng</string>
     <string name="country_netherlands">Hà Lan</string>
-    <string name="email_us">Gửi thư</string>
-    <string name="visit_website">Trang chủ</string>
-    <string name="about_support">Hỗ trợ</string>
-    <string name="support_rate">Đánh giá</string>
-    <string name="support_rate_description">Đánh giá trên Cửa hàng Google Play</string>
     <string name="webview_error">Thiết bị này không hỗ trợ WebView, nó là cần thiết để xem changelog và giấy phép. Đây là một thành phần hệ thống.</string>
-    <string name="email">Email</string>
     <string name="time_sync_warning_title">Tự đồng bộ thời gian</string>
     <string name="time_sync_warning_message">Exory Authenticator dựa vào việc thời gian hệ thống được đồng bộ để tạo các mã chính xác. Một sự sai lệch chỉ vài giây cũng có thể dẫn đến các mã không chính xác. Có vẻ như thiết bị của bạn không được thiết lập tự đồng bộ thời gian. Bạn có muốn bật tính năng này?</string>
     <string name="time_sync_warning_disable">Đừng cảnh báo tôi nữa. Tôi biết tôi đang làm gì.</string>

@@ -432,13 +432,7 @@
     <string name="third_party_licenses">Tredjepartslicenser</string>
     <string name="third_party_licenses_description">Licenser fra tredjepartsbibliotekerne Exory Authenticator bruger</string>
     <string name="country_netherlands">Nederlandene</string>
-    <string name="email_us">Skriv en e-mail</string>
-    <string name="visit_website">Besøg vores websted</string>
-    <string name="about_support">Support</string>
-    <string name="support_rate">Bedøm</string>
-    <string name="support_rate_description">Støt os ved at skrive en anmeldelse i Google Play Store</string>
     <string name="webview_error">Denne enhed understøtter ikke webvisning, hvilket kræves for at vise ændringslog og licens. En systemkomponent mangler.</string>
-    <string name="email">E-mail</string>
     <string name="time_sync_warning_title">Automatisk tidssynkronisering</string>
     <string name="time_sync_warning_message">Exory Authenticator er afhængig af systemtiden for at være i synk til generering af korrekte koder. En afvigelse på kun et par sekunder kan resultere i forkerte koder. Det ser ud til, at enheden ikke er opsat til auto-synk af tid. Opsæt dette nu?</string>
     <string name="time_sync_warning_disable">Ophør med at advare mig. Jeg ved, hvad jeg gør.</string>

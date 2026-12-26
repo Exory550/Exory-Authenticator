@@ -356,14 +356,8 @@
     <string name="third_party_licenses">サードパーティ ライセンス</string>
     <string name="third_party_licenses_description">Exory Authenticatorが使用するサードパーティライブラリのライセンス</string>
     <string name="country_netherlands">オランダ</string>
-    <string name="email_us">メールを書く</string>
-    <string name="visit_website">ウェブサイトを表示</string>
-    <string name="about_support">サポート</string>
-    <string name="support_rate">評価する</string>
-    <string name="support_rate_description">Google Play ストアにレビューを投稿してサポートしてください</string>
     <string name="webview_error">このデバイスはWebビューをサポートしていません。これはchangelogとライセンスを表示するために必要です。システムコンポーネントがありません。
 このデバイスは、更新履歴やライセンスを表示するために必要なWebビューをサポートしていません。システムコンポーネントが不足しています。</string>
-    <string name="email">メール</string>
     <string name="time_sync_warning_title">自動時刻同期</string>
     <string name="time_sync_warning_message">Exory Authenticatorが正しいコードを生成するためには、システム時刻が正しく同期されている必要があります。 わずか数秒のずれでも誤ったコードを生成する可能性があります。このデバイスは時刻を自動的に同期するように設定されていないようです。今すぐ同期しますか？</string>
     <string name="time_sync_warning_disable">警告は不要です。</string>

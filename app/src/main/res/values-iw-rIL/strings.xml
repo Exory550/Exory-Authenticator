@@ -418,13 +418,7 @@
     <string name="third_party_licenses">רישיונות של צד שלישי</string>
     <string name="third_party_licenses_description">רישיונות של ספריות צד שלישי שבהן משתמשת Exory Authenticator</string>
     <string name="country_netherlands">הולנד</string>
-    <string name="email_us">כתוב מייל</string>
-    <string name="visit_website">בקר באתר שלנו</string>
-    <string name="about_support">תמיכה</string>
-    <string name="support_rate">דירוג</string>
-    <string name="support_rate_description">תמכו בנו על ידי השארת ביקורת בחנות Google Play</string>
     <string name="webview_error">מכשיר זה אינו תומך בתצוגת אינטרנט, הנחוצה להצגת יומן השינויים והרישיון. חסר לו רכיב מערכת.</string>
-    <string name="email">אימייל</string>
     <string name="time_sync_warning_title">סנכרון זמן אוטומטי</string>
     <string name="time_sync_warning_message">Exory Authenticator מסתמכת על זמן המערכת להיות מסונכרן כדי ליצור קודים נכונים. סטייה של מספר שניות בלבד עלולה לגרום לקודים שגויים. נראה שהמכשיר שלך לא מוגדר לסנכרון אוטומטי של השעה. האם תרצה לעשות זאת כעת?</string>
     <string name="time_sync_warning_disable">תפסיק להזהיר אותי. אני יודע מה אני עושה.</string>

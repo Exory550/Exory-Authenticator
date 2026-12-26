@@ -454,13 +454,7 @@
     <string name="third_party_licenses">Лицензии третьих сторон</string>
     <string name="third_party_licenses_description">Лицензии сторонних библиотек, используемых в Exory Authenticator</string>
     <string name="country_netherlands">Нидерланды</string>
-    <string name="email_us">Написать эл. письмо</string>
-    <string name="visit_website">Посетить сайт</string>
-    <string name="about_support">Поддержка</string>
-    <string name="support_rate">Оценить</string>
-    <string name="support_rate_description">Поддержите нас, оставив отзыв в Google Play</string>
     <string name="webview_error">Это устройство не поддерживает веб-просмотр, необходимый для просмотра списка изменений и лицензии, т.к. в нём отсутствует соответствующий системный компонент.</string>
-    <string name="email">Адрес электронной почты</string>
     <string name="time_sync_warning_title">Автосинхронизация времени</string>
     <string name="time_sync_warning_message">Exory Authenticator полагается на системное время для генерации правильных кодов. Отклонение всего в несколько секунд может привести к неверным кодам. Кажется, ваше устройство не настроено для автоматической синхронизации времени. Хотите сделать это сейчас?</string>
     <string name="time_sync_warning_disable">Прекратите меня предупреждать, я знаю, что делаю.</string>

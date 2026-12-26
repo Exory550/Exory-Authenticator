@@ -454,13 +454,7 @@
     <string name="third_party_licenses">Licence třetí strany</string>
     <string name="third_party_licenses_description">Licence knihoven třetích stran použitých v Exory Authenticatoru</string>
     <string name="country_netherlands">Nizozemsko</string>
-    <string name="email_us">Pošlete nám e-mail</string>
-    <string name="visit_website">Navštivte náš web</string>
-    <string name="about_support">Podpora</string>
-    <string name="support_rate">Ohodnoťte aplikaci</string>
-    <string name="support_rate_description">Podpořte nás napsáním recenze v obchodě Google Play</string>
     <string name="webview_error">Vaše zařízení nepodporuje WebView, které je nutné pro zobrazení seznamu změn a licence. Tato komponenta zřejmě chybí v systému.</string>
-    <string name="email">E-mail</string>
     <string name="time_sync_warning_title">Automatická synchronizace času</string>
     <string name="time_sync_warning_message">Exory Authenticator při generování správných kódů spoléhá na synchronizaci systémového času. Odchylka pouze několika sekund může mít za následek nesprávné kódy. Zdá se, že vaše zařízení není nakonfigurováno pro automatickou synchronizaci času. Chcete nastavit automatickou synchronizaci času?</string>
     <string name="time_sync_warning_disable">Už mě neupozorňujte. Vím, co dělám.</string>

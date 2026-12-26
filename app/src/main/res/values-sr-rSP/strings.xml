@@ -443,13 +443,7 @@
     <string name="third_party_licenses">Лиценце треће стране</string>
     <string name="third_party_licenses_description">Лиценце библиотека трећих страна које користи Exory Authenticator</string>
     <string name="country_netherlands">Холандија</string>
-    <string name="email_us">Напишите имејл</string>
-    <string name="visit_website">Посетите наш веб-сајт</string>
-    <string name="about_support">Подршка</string>
-    <string name="support_rate">Оцени</string>
-    <string name="support_rate_description">Подржите нас тако што ћете оставити рецензију у Google Play продавници</string>
     <string name="webview_error">Овај уређај не подржава веб-приказ, који је неопходан за преглед евиденције промена и лиценце. Недостаје системска компонента.</string>
-    <string name="email">Имејл</string>
     <string name="time_sync_warning_title">Аутоматска синхронизација времена</string>
     <string name="time_sync_warning_message">Exory Authenticator се ослања на системско време да буде синхронизовано да генерише исправне кодове. Одступање од само неколико секунди може довести до нетачних кодова. Изгледа да ваш уређај није конфигурисан да аутоматски синхронизује време. Желите ли да то урадите сада?</string>
     <string name="time_sync_warning_disable">Престаните да ме упозоравате. Знам шта радим.</string>

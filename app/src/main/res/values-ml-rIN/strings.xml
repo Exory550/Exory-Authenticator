@@ -351,13 +351,7 @@
     <string name="third_party_licenses">മൂന്നാം കക്ഷി ലൈസൻസുകൾ</string>
     <string name="third_party_licenses_description">ഏജിസ് ഉപയോഗിക്കുന്ന മൂന്നാം കക്ഷി ലൈബ്രറികളുടെ ലൈസൻസുകൾ</string>
     <string name="country_netherlands">നെതർലാൻഡ്സ്</string>
-    <string name="email_us">ഒരു ഇ - മെയിൽ എഴുതുക</string>
-    <string name="visit_website">ഞങ്ങളുടെ വെബ്സൈറ്റ് സന്ദർശിക്കുക</string>
-    <string name="about_support">പിന്തുണ</string>
-    <string name="support_rate">നിരക്ക്</string>
-    <string name="support_rate_description">Google Play Store-ൽ ഒരു അവലോകനം നൽകി ഞങ്ങളെ പിന്തുണയ്ക്കുക</string>
     <string name="webview_error">ഈ ഉപകരണം വെബ് കാഴ്‌ചയെ പിന്തുണയ്‌ക്കുന്നില്ല, ഇത് ചേഞ്ച്‌ലോഗും ലൈസൻസും കാണുന്നതിന് ആവശ്യമാണ്. ഇതിന് ഒരു സിസ്റ്റം ഘടകം നഷ്‌ടമായിരിക്കുന്നു.</string>
-    <string name="email">ഇമെയിൽ</string>
     <string name="time_sync_warning_title">യാന്ത്രിക സമന്വയം</string>
     <string name="time_sync_warning_message">ശരിയായ കോഡുകൾ സൃഷ്‌ടിക്കുന്നതിന് ഏജിസ് സിസ്റ്റം സമയത്തെ ആശ്രയിക്കുന്നു. കുറച്ച് സെക്കൻ്റുകൾ മാത്രം വ്യതിചലിക്കുന്നത് തെറ്റായ കോഡുകൾക്ക് കാരണമായേക്കാം. സമയം സ്വയമേവ സമന്വയിപ്പിക്കുന്നതിന് നിങ്ങളുടെ ഉപകരണം കോൺഫിഗർ ചെയ്തിട്ടില്ലെന്ന് തോന്നുന്നു. ഇപ്പോൾ അങ്ങനെ ചെയ്യാൻ നിങ്ങൾ ആഗ്രഹിക്കുന്നുണ്ടോ?</string>
     <string name="time_sync_warning_disable">എനിക്ക് മുന്നറിയിപ്പ് നൽകുന്നത് നിർത്തുക. ഞാൻ എന്താണ് ചെയ്യുന്നതെന്ന് എനിക്കറിയാം.</string>

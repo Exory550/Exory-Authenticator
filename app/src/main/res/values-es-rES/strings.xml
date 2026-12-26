@@ -432,13 +432,7 @@
     <string name="third_party_licenses">Licencias de terceros</string>
     <string name="third_party_licenses_description">Licencias de las bibliotecas de terceros usadas por Exory Authenticator</string>
     <string name="country_netherlands">Países Bajos</string>
-    <string name="email_us">Contacta por correo electrónico</string>
-    <string name="visit_website">Visita nuestra web</string>
-    <string name="about_support">Soporte</string>
-    <string name="support_rate">Valorar</string>
-    <string name="support_rate_description">Colabora dejando tu reseña en Google Play Store</string>
     <string name="webview_error">Este dispositivo no soporta web view, lo cual es necesario para visualizar el registro de cambios y la licencia. Falta un componente del sistema.</string>
-    <string name="email">Correo electrónico</string>
     <string name="time_sync_warning_title">Sincronización automática de hora</string>
     <string name="time_sync_warning_message">Exory Authenticator depende que la hora de tu dispositivo esté bien para generar códigos válidos en cada momento. Una pequeña diferencia de unos segundos podría hacer que los códigos no se acepten. Parece que tu dispositivo no está configurado para sincronizar automáticamente la hora. ¿Quieres hacerlo ahora?</string>
     <string name="time_sync_warning_disable">No molestar, sé muy bien lo que hago.</string>
