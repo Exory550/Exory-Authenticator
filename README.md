@@ -46,3 +46,12 @@ Exory Authenticator is a fork of [Aegis Authenticator](https://github.com/beemde
 ## License
 
 GNU General Public License v3.0, see [LICENSE](LICENSE). Bundled third-party libraries keep their own licenses.
+
+## Support the project
+
+If you find this project useful, you can support its development. Thank you!
+
+- [SociaBuzz](https://sociabuzz.com/exory/tribe)
+- [Saweria](https://saweria.co/exory)
+
+Donations are voluntary and unlock no extra features.
